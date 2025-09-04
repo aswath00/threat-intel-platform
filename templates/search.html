@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Search Threats</title></head>
+<body>
+<h2>Search Results for "{{ query }}"</h2>
+<a href="/">Back to Dashboard</a>
+<table border="1">
+<tr><th>IOC</th><th>Type</th><th>Source</th><th>Description</th></tr>
+{% for threat in results %}
+<tr>
+  <td>{{ threat[1] }}</td>
+  <td>{{ threat[2] }}</td>
+  <td>{{ threat[3] }}</td>
+  <td>{{ threat[4] }}</td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Add Threat</title></head>
+<body>
+<h2>Add Indicator of Compromise</h2>
+<form method="post">
+  <label>IOC: <input name="ioc"></label><br>
+  <label>Type: 
+    <select name="type">
+      <option>IP</option><option>Domain</option><option>Hash</option>
+    </select>
+  </label><br>
+  <label>Source: <input name="source"></label><br>
+  <label>Description: <textarea name="description"></textarea></label><br>
+  <button type="submit">Add</button>
+</form>
+<a href="/">Back</a>
+</body>
+</html>

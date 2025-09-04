@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Threat Dashboard</title></head>
+<body>
+<h2>Threat Intelligence By Aswath A B</h2>
+<a href="/add">Add New Threat</a> | 
+<form method="get" action="/search" style="display:inline">
+  <input name="q" placeholder="Search IOC">
+  <button type="submit">Search</button>
+</form>
+<table border="1">
+<tr><th>IOC</th><th>Type</th><th>Source</th><th>Description</th></tr>
+{% for threat in threats %}
+<tr>
+  <td>{{ threat[1] }}</td>
+  <td>{{ threat[2] }}</td>
+  <td>{{ threat[3] }}</td>
+  <td>{{ threat[4] }}</td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>
